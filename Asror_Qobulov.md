@@ -3,23 +3,23 @@
 <p align="center"><strong>Full-Stack Software Engineer</strong> · Python · FastAPI · Odoo · PostgreSQL · React / Vue</p>
 
 <p align="center">
-<a href="mailto:qobulovasror0@gmail.com">qobulovasror0@gmail.com</a> · +998 93 358 28 27 · Tashkent, Uzbekistan · Open to remote<br>
-<a href="https://www.linkedin.com/in/asrorqobulov/">linkedin.com/in/asrorqobulov</a> · <a href="https://github.com/qobulovasror">github.com/qobulovasror</a> · <a href="https://qobulov.uz/">qobulov.uz</a>
+<a href="mailto:qobulovasror0@gmail.com">qobulovasror0@gmail.com</a> · +998 93 358 28 27 · <a href="https://t.me/Qobulov_Asror">Telegram: @Qobulov_Asror</a><br>
+Tashkent, Uzbekistan · Open to remote · <a href="https://www.linkedin.com/in/asrorqobulov/">linkedin.com/in/asrorqobulov</a> · <a href="https://github.com/qobulovasror">github.com/qobulovasror</a> · <a href="https://qobulov.uz/">qobulov.uz</a>
 </p>
 
 ---
 
 ## Summary
 
-Full-stack engineer with 1.5 years of commercial experience, plus freelance and personal projects since 2022. I build Python backends (FastAPI, Odoo) and React/Vue interfaces, with a focus on business-process automation and AI agents.
+Full-stack engineer with 2.5+ years of experience, including freelance work. I build Python backends (FastAPI, Odoo) and React/Vue interfaces, with a focus on ERP automation, integrations and performance.
 
 ---
 
 ## Skills
 
-- **Backend:** Python (FastAPI, Flask), Odoo (custom modules, ORM), Node.js (Express, NestJS), REST API, WebSocket
+- **Backend:** Python (FastAPI), Odoo 17 (ORM, module customization), Node.js (Express, NestJS), REST API
 - **Frontend & mobile:** React, Vue, TypeScript, Odoo Owl, React Native (Expo), HTML/CSS
-- **Databases:** PostgreSQL, MySQL, SQLite
+- **Databases:** PostgreSQL, Redis, SQLite
 - **DevOps & tools:** Docker, GitLab CI/CD, GitHub Actions, Linux, Git
 
 ---
@@ -28,20 +28,20 @@ Full-stack engineer with 1.5 years of commercial experience, plus freelance and 
 
 ### Software Engineer — *SUMMERTACH LLC* · *May 2025 – Present*
 
-**ERP automation (Odoo, Python)** — *May 2025 – Apr 2026*
+**ERP automation** — *May 2025 – Apr 2026* · *Python, Odoo 17, PostgreSQL, Owl, LangChain, Gemini*
 
-- Built an AI agent (Gemini, LangChain) as a separate service: users query and manage Odoo data through a chat interface, under their own Odoo credentials.
-- Developed custom Odoo modules that replaced manual workflows in Sales/CRM, Purchase and HR, used by up to 15 employees.
+- Cut Point of Sale opening time from 40 seconds to 3–5 seconds by optimizing and reducing queries.
+- Built an AI agent that lets 6–10 users get Odoo data by voice message or ready-made buttons, with role-based access.
+- Customized Odoo modules for Sales/CRM, Purchase and HR and built modules that connect them, replacing manual workflows for up to 15 employees.
 - Created app-like interfaces with custom Owl widgets.
 
-**Mobile app (React Native)** — *Apr 2026 – Present*
+**Mobile app** — *Apr 2026 – Present* · *React Native, Expo*
 
-- Redesigned the company's Android and iOS app with React Native and Expo.
-- Improved list performance with memoized components, data caching and fewer re-renders.
+- Redesigned the company's Android and iOS app and improved list performance with memoization and data caching.
 
-**VoIP integration (Vue)** — *Aug 2026*
+**VoIP integration** — *Aug 2026* · *Vue, DjangoPBX, REST API*
 
-- Integrated DjangoPBX telephony into a web product via its API: incoming and outgoing calls, forwarding, recording and dialplan management.
+- Integrated telephony into a web product: incoming and outgoing calls, forwarding, recording and dialplan management.
 
 ### Freelance / Client Projects · *2022 – 2024*
 
@@ -51,8 +51,8 @@ Full-stack engineer with 1.5 years of commercial experience, plus freelance and 
 
 ## Projects
 
-**Speech data collection platform**
-- REST API and Telegram bot for recording and reviewing speech audio, with JWT auth, role-based access and statistics. *FastAPI, SQLAlchemy, PostgreSQL, Alembic, python-telegram-bot*
+**Speech data collection platform** (company project)
+- Built a REST API and Telegram bot that collected voice recordings from 100+ people for AI voice training, with peer review of recordings, role-based access and PostgreSQL indexing. *FastAPI, SQLAlchemy, PostgreSQL, Alembic*
 
 **EnglishFlow — vocabulary-learning platform** ([GitHub](https://github.com/qobulovasror/englishflow))
 - Spaced-repetition API shared by web, mobile and browser-extension clients, with JWT auth, RBAC, tests and CI. *NestJS, Prisma, PostgreSQL, Vue 3, Flutter, Docker*
