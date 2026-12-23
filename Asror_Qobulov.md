@@ -26,7 +26,7 @@ Full-stack engineer with 2.5+ years of experience, including freelance work. I b
 
 ## Experience
 
-### Software Engineer — *SUMMERTACH LLC* · *May 2025 – Present*
+### Software Engineer — *SUMMERTECH LLC* · *May 2025 – Present*
 
 **ERP automation** — *May 2025 – Apr 2026* · *Python, Odoo 17, PostgreSQL, Owl, LangChain, Gemini*
 
