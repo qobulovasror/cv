@@ -43,7 +43,7 @@ Full-stack engineer with 2.5+ years of experience, including freelance work. I b
 
 - Integrated telephony into a web product: incoming and outgoing calls, forwarding, recording and dialplan management.
 
-### Freelance / Client Projects · *2022 – 2024*
+### Freelance / Client Projects · *Sep 2023 – Dec 2024*
 
 - Built Telegram bots and business-process automation for small clients. *Python, python-telegram-bot*
 
