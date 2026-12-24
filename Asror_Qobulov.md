@@ -1,6 +1,6 @@
 <h1 align="center">Asror Qobulov</h1>
 
-<p align="center"><strong>Full-Stack Software Engineer</strong> · Python · FastAPI · Odoo · PostgreSQL · React / Vue</p>
+<p align="center"><strong>Full-Stack Software Engineer</strong> · Python · Odoo · PostgreSQL · React</p>
 
 <p align="center">
 <a href="mailto:qobulovasror0@gmail.com">qobulovasror0@gmail.com</a> · +998 93 358 28 27 · <a href="https://t.me/Qobulov_Asror">Telegram: @Qobulov_Asror</a><br>
@@ -11,16 +11,16 @@ Tashkent, Uzbekistan · Open to remote · <a href="https://www.linkedin.com/in/a
 
 ## Summary
 
-Full-stack engineer with 2.5+ years of experience, including freelance work. I build Python backends (FastAPI, Odoo) and React/Vue interfaces, with a focus on ERP automation, integrations and performance.
+Full-stack engineer with 2.5+ years of experience, including freelance work. I build Python and Odoo backends and React interfaces, with a focus on ERP automation, integrations and performance.
 
 ---
 
 ## Skills
 
-- **Backend:** Python (FastAPI), Odoo 17 (ORM, module customization), Node.js (Express, NestJS), REST API
-- **Frontend & mobile:** React, Vue, TypeScript, Odoo Owl, React Native (Expo), HTML/CSS
+- **Backend:** Python (FastAPI), Odoo 17 (ORM, module customization), REST API
+- **Frontend & mobile:** React, TypeScript, Odoo Owl, React Native (Expo)
 - **Databases:** PostgreSQL, Redis, SQLite
-- **DevOps & tools:** Docker, GitLab CI/CD, GitHub Actions, Linux, Git
+- **DevOps & tools:** Docker, GitLab CI/CD, Linux, Git
 
 ---
 
@@ -35,7 +35,7 @@ Full-stack engineer with 2.5+ years of experience, including freelance work. I b
 - Customized Odoo modules for Sales/CRM, Purchase and HR and built modules that connect them, replacing manual workflows for up to 15 employees.
 - Created app-like interfaces with custom Owl widgets.
 
-**Mobile app** — *Apr 2026 – Present* · *React Native, Expo*
+**Mobile app** — *Apr 2026 – Jul 2026* · *React Native, Expo*
 
 - Redesigned the company's Android and iOS app and improved list performance with memoization and data caching.
 
@@ -72,4 +72,4 @@ Full-stack engineer with 2.5+ years of experience, including freelance work. I b
 
 ## Languages
 
-Uzbek — Native · English — B1 (Intermediate) · Russian — A1
+Uzbek — Native · English — B2
